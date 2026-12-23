@@ -565,6 +565,19 @@ class Metro_Sitemap {
 				'rewrite'      => false,
 				'show_ui'      => true,  // TODO: should probably have some sort of custom UI
 				'show_in_menu' => false, // Since we're manually adding a Sitemaps menu, no need to auto-add one through the CPT.
+				'map_meta_cap' => true,
+				'capabilities' => array(
+					'edit_posts'             => 'manage_options',
+					'edit_others_posts'      => 'manage_options',
+					'edit_private_posts'     => 'manage_options',
+					'edit_published_posts'   => 'manage_options',
+					'publish_posts'          => 'manage_options',
+					'read_private_posts'     => 'manage_options',
+					'delete_posts'           => 'manage_options',
+					'delete_others_posts'    => 'manage_options',
+					'delete_private_posts'   => 'manage_options',
+					'delete_published_posts' => 'manage_options',
+				),
 				'supports'     => array(
 					'title',
 					),
